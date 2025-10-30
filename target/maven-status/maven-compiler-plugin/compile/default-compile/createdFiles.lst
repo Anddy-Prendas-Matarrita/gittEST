@@ -1,0 +1,11 @@
+domain\Repo.class
+module-info.class
+service\GitHubApi.class
+util\Formatter.class
+domain\User.class
+domain\LanguageStats.class
+service\HttpClientFactory.class
+util\RateLimitInfo.class
+ui\MainApp.class
+ui\MainController.class
+service\ApiException.class
